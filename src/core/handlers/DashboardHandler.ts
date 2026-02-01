@@ -2,6 +2,7 @@ import { DashboardView } from "../../ui/pages/DashboardView";
 import { UserController } from "../controllers/UserController";
 import type { UserEntity, UserModel } from "../entities/user";
 import { UserRequest } from "../requests/UserRequests";
+import { GetUsersUseCase } from "../useCase/GetUsersUseCase";
 
 export class DashboardHandler{
 
@@ -9,7 +10,8 @@ export class DashboardHandler{
 
   async handler(){
     const request = new UserRequest();
-    const factory = new UserController(request);
+    const usersUseCase = new GetUsersUseCase(request);
+    const factory = new UserController(usersUseCase);
     const users: UserModel[] = await factory.getUsers();
     try {
     const dashboard = new DashboardView(users);

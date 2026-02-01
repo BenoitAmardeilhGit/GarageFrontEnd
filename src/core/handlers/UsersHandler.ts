@@ -3,6 +3,7 @@ import { UserController } from "../controllers/UserController";
 import type { UserModel } from "../entities/user";
 import { UserRequest } from "../requests/UserRequests";
 import type { RouterHandler } from "../routers/Router";
+import { GetUsersUseCase } from "../useCase/GetUsersUseCase";
 
 export class UsersHandler implements RouterHandler{
 
@@ -10,7 +11,8 @@ export class UsersHandler implements RouterHandler{
 
   async handler(){
     const request = new UserRequest();
-    const factory = new UserController(request);
+    const usersUseCase = new GetUsersUseCase(request);
+    const factory = new UserController(usersUseCase);
     const users: UserModel[] = await factory.getUsers();
     try {
       const userView = new UserView(users);
