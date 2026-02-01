@@ -1,0 +1,12 @@
+:root{
+  --header-bg: rgb(14, 79, 157);
+  --menu-bg: rgb(230, 230, 230);
+  --body-bg: rgb(225, 237, 248);
+  --tiles-bg: white;
+
+  --main-border-color: rgb(240, 240, 240);
+  --text-color: white;
+
+  /* SCROLL BAR */
+  --hw-scroll-bar: 5px;
+}

@@ -1,0 +1,4 @@
+export class CarRequest{
+
+  constructor(){}
+}

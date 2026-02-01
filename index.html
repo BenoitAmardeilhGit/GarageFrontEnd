@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>garage</title>
+  </head>
+  <body>
+    <div id="app-containe">
+      <header>
+        <div>
+          <p id="title">Location</p>
+        </div>
+        <nav>
+          <ul>
+            <li><a data-url="/parametres">Paramètres</a></li>
+            <li><a data-url="/compte">Compte</a></li>
+          </ul>
+        </nav>
+      </header>
+      <div id="main-container">
+        <div id="menu-container">
+          <div id="menu-list-container">
+            <ul>
+              <li><a data-url="/dashboard">Dashboard</a></li>
+              <li><a data-url="/vehicules">Liste des véhicules</a></li>
+              <li><a data-url="/utilisateurs">Liste des utilisateurs</a></li>
+              <li><a data-url="/gestionnaire">Gestionnaire</a></li>
+            </ul>
+          </div>
+        </div>
+        <div id="body-container"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <script type="module" src="/src/ui/styles.ts"></script>
+  </body>
+</html>

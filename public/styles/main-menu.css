@@ -1,0 +1,23 @@
+#menu-container {
+  background-color: var(--menu-bg);
+  border-right: 1px solid var(--main-border-color);
+  width: 200px;
+  flex: 1;
+}
+
+#menu-container ul {
+  padding-top: 40px;
+}
+
+#menu-container li {
+}
+
+#menu-container a {
+  padding: 10px 10px 10px 20px;
+  color: black;
+}
+
+#menu-container a:hover {
+  background-color: rgb(219, 219, 219);
+  cursor: pointer;
+}

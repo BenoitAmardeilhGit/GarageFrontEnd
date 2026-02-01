@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria;
+}
+
+#app-containe {
+  background-color: red;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-width: 1200px;
+  height: 100vh;
+  display: flex;         
+  flex-direction: column;
+}
+
+#main-container {
+  display: flex;
+  flex: 1;
+  min-height: 0; /* CRUCIAL pour les conteneurs flex imbriqués */
+}
+
+#body-container {
+  background-color: var(--body-bg);
+  width: calc(100% - 200px);
+}
+
+a {
+  display: block;
+  text-decoration: none;
+}

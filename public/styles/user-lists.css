@@ -1,0 +1,76 @@
+#main-container-table{
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 10px;
+}
+
+#container-table{
+  overflow: scroll;
+  height: 100%;
+}
+
+#users-table{
+  width: 100%;
+}
+#users-table{
+  border-collapse: collapse;
+  background-color: white;
+}
+
+#user-table thead{
+  background-color: rgb(230, 230, 230);
+}
+
+#users-table thead th{
+  background-color: white;
+  padding: 15px 10px;
+
+}
+
+#users-table thead{
+  background-color: rgb(184, 43, 43);
+  position: sticky;
+  inset-block-start: 0;
+}
+
+#users-table th,
+#users-table td{
+  border: 1px solid rgb(224, 224, 224);
+  text-align: left;
+  white-space: nowrap;      /* Empêche le texte de passer à la ligne */
+}
+
+#users-table td{
+  padding: 15px 10px;
+}
+
+#users-table tbody tr:nth-child(2n)
+{
+background: rgb(235, 235, 235);
+}
+
+/*
+  SCROLL BAR
+*/
+
+/* width */
+::-webkit-scrollbar {
+  width: var(--hw-scroll-bar);
+  height: var(--hw-scroll-bar);
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
