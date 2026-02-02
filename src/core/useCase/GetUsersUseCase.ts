@@ -1,6 +1,5 @@
 import { UserModel } from "../entities/user";
-import type { ApiUserResponse } from "../interfaces/ApiUserResponse";
-import type { UserRepository } from "../repository/UserRepository";
+import type { ApiUserResponse, UserRepository } from "../repository/UserRepository";
 
 export class GetUsersUseCase{
 

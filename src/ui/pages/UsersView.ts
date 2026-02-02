@@ -12,7 +12,7 @@ export class UserView {
   render() {
     return `
     <div id="main-container-table">
-      <h1>Utilisateurs</h1>
+      <h1>Liste des utilisateurs</h1>
       <div id="container-table">
         ${
           TableComponent.render(this.users, {

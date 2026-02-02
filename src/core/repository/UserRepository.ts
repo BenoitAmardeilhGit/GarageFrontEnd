@@ -1,5 +1,11 @@
 import type { UserEntity } from "../entities/user";
-import type { ApiUserResponse } from "../interfaces/ApiUserResponse";
+
+export interface ApiUserResponse{
+  message: string,
+  data: UserEntity[],
+  error: boolean,
+  errorValue: number
+}
 
 export interface UserRepository {
   /**

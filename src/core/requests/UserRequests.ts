@@ -1,14 +1,9 @@
 import type { UserEntity } from "../entities/user";
-import type { ApiUserResponse } from "../interfaces/ApiUserResponse";
-import type { UserRepository } from "../repository/UserRepository";
+import type { ApiUserResponse, UserRepository } from "../repository/UserRepository";
 
 export class UserRequest implements UserRepository {
   constructor() {}
 
-  /**
-   *
-   * @returns
-   */
 async get(): Promise<ApiUserResponse> {
   const url = "http://localhost:3000/users";
 

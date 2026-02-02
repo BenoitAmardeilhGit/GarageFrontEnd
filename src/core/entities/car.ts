@@ -29,8 +29,12 @@ export class CarModel{
     return this.props.years;
   }
 
-  create(props: CarEntity){
+  static create(props: CarEntity){
     if(!props) throw new Error('Aucun paramètre !')
     return new CarModel(props)
+  }
+
+  getJSon(){
+    return {...this.props}
   }
 }
